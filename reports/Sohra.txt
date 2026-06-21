@@ -1,0 +1,43 @@
+==============================================================================
+CONSTITUENCY PROFILE
+==============================================================================
+
+1. CONSTITUENCY SNAPSHOT
+------------------------------------------------------------------------------
+Constituency ID       : MH029
+Constituency Name     : Jowai
+District              : West Jaintia Hills
+Region                : Jaintia Hills
+Electorate 2023       : 54,304
+Primary Occupation    : Trade & Services
+Literacy Rate         : 86.1%
+
+⚠ WARNING: Constituency Development Fund utilisation is below 60%.
+Current Fund Utilisation: 47.8%
+
+2. SCHEME STATUS
+------------------------------------------------------------------------------
+MGNREGS Person-Days             : 8622         | State: ↓ below avg  | Region: ↓ below avg
+PM Awas Completion (%)          : 64.10        | State: ↓ below avg  | Region: ↓ below avg
+JJM Tap Coverage (%)            : 80.30        | State: ↑ above avg  | Region: ↑ above avg
+PM-KISAN Beneficiaries          : 621          | State: ↓ below avg  | Region: ↓ below avg
+
+3. INFRASTRUCTURE
+------------------------------------------------------------------------------
+Road Length (km)                : 49.40        | State: ↓ below avg  | Region: ↓ below avg
+Pucca Road (%)                  : 81.90        | State: ↑ above avg  | Region: ↑ above avg
+4G Coverage (%)                 : 70.90        | State: ↑ above avg  | Region: ↑ above avg
+Health Sub-Centres              : 8            | State: ↓ below avg  | Region: ↓ below avg
+Primary Health Centres          : 4            | State: ↑ above avg  | Region: ↓ below avg
+Community Health Centres        : 1            | State: ↓ below avg  | Region: ↓ below avg
+Govt Primary Schools            : 9            | State: ↓ below avg  | Region: ↓ below avg
+Govt Secondary Schools          : 5            | State: ↓ below avg  | Region: ↓ below avg
+
+4. ADDITIONAL BENCHMARKING
+------------------------------------------------------------------------------
+Electorate                      : 54304        | State: ↑ above avg  | Region: ↑ above avg
+Literacy Rate (%)               : 86.10        | State: ↑ above avg  | Region: ↑ above avg
+Fund Utilisation (%)            : 47.80        | State: ↓ below avg  | Region: ↓ below avg
+
+Legend: ↑ above average | ↓ below average | ≈ at average
+==============================================================================
